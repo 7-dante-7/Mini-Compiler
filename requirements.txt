@@ -1,0 +1,13 @@
+# Mini Compiler IDE Requirements
+# Core dependencies for the compiler and GUI
+
+# PLY (Python Lex-Yacc) - For lexical analysis and parsing
+ply>=3.11
+
+# Tkinter is included with Python standard library
+# No additional GUI dependencies needed
+
+# Optional: For enhanced development experience
+# pytest>=7.0.0  # For unit testing
+# black>=22.0.0   # For code formatting
+# flake8>=4.0.0   # For code linting
